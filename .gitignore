@@ -2,5 +2,5 @@ venv/
 data/
 models/
 logs/
-_pycache_/
+__pycache__/
 **/desktop.ini
